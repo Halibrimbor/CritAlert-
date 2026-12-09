@@ -184,5 +184,4 @@ The project code was validated successfully with:
 python -m py_compile app.py
 ```
 
-This completed without errors.
-        
+This completed without errors.  
